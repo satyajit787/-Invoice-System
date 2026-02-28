@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice System</title>
+    <link rel="stylesheet" href="./Style/styles.css">
+</head>
+
+<body>
+
+    <div class="mainBox">
+        <div class="inputBox">
+            <div class="heding">
+                <h2>INVOICE</h2>
+            </div>
+            <div class="items">
+                <div class="details">
+                    <div style="display: flex;align-items: center; flex-direction: column;gap: 10px;">
+                        <div class="inputField">
+                            <span>Customer</span> <input id="inCustomer" type="text" placeholder="Enter Customer name..">
+                        </div>
+                        <div class="inputField">
+                            <span>Address</span> <input id="inAddress" type="text" placeholder="Full Address..">
+                        </div>
+                        <div class="inputField">
+                            <span>City</span> <input id="inCity" type="text" placeholder="City name..">
+                        </div>
+                    </div>
+
+                    <div style="display: flex;align-items: center; flex-direction: column;gap: 10px;">
+                        <div class="inputFieldno">
+                            <span>inv.No</span> <input id="inInv_No" type="number" value="0">
+                        </div>
+                        <div class="inputFieldno">
+                            <span>inv.Date</span> <input id="inInv_Date" type="date">
+                        </div>
+                    </div>
+                </div>
+
+                <table style="width: 100% !important; height: 30% !important;" border="1">
+                    <thead style="background-color: rgb(205,230,240,1);">
+                        <tr>
+                            <th>#</th>
+                            <th>Particular</th>
+                            <th>Qty</th>
+                            <th>Rate</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th>1</th>
+                            <th><input id="inItem1" class="table" type="text" placeholder="item 1"></th>
+                            <th><input id="inQty1" class="table" type="number" value="0"></th>
+                            <th><input id="inRate1" class="table" type="number" value="0"></th>
+                            <th>
+                                <div class="amout"><span id="inAmount1">0</span></div>
+                            </th>
+                        </tr>
+                        <tr>
+                            <th>2</th>
+                            <th><input id="inItem2" class="table" type="text" placeholder="item 2"></th>
+                            <th><input id="inQty2" class="table" type="number" value="0"></th>
+                            <th><input id="inRate2" class="table" type="number" value="0"></th>
+                            <th>
+                                <div class="amout"><span id="inAmount2">0</span></div>
+                            </th>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="last">
+                    <button onclick="updateInvoice()">Print</button>
+
+                    <div class="lastBox">
+                        <div class="Totle"><span>Total</span>
+                            <p id="inTotalAmount">0</p>
+                        </div>
+
+                        <div class="Totle"><span>GST</span>
+                            <input id="inGST" type="number" value="0"> (%)
+                        </div>
+
+                        <div class="Totle"><span>Net Amt</span>
+                            <p id="inNetAmount">0</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="outputBox">
+            <div class="heding">
+                <h2>INVOICE</h2>
+            </div>
+            <div class="items">
+                <div class="details">
+                    <div style="display: flex;align-items: center; flex-direction: column;gap: 10px;">
+                        <div class="inputField">
+                            <span>Customer</span>
+                            <p id="outCustomer"></p>
+                        </div>
+                        <div class="inputField">
+                            <span>Address</span>
+                            <p id="outAddress"></p>
+                        </div>
+                        <div class="inputField">
+                            <span>City</span>
+                            <p id="outCity"></p>
+                        </div>
+                    </div>
+
+                    <div style="display: flex;align-items: center; flex-direction: column;gap: 10px;">
+                        <div class="inputFieldno">
+                            <span>inv.No</span>
+                            <p id="outInv_No"></p>
+                        </div>
+                        <div class="inputFieldno">
+                            <span>inv.Date</span>
+                            <p id="outInv_Date"></p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- <div class="inputItems"> -->
+                <table style="width: 100% !important; height: 30% !important;" border="1">
+                    <thead style="background-color: rgb(205,230,240,1);">
+                        <tr>
+                            <th>#</th>
+                            <th>Particular</th>
+                            <th>Qty</th>
+                            <th>Rate</th>
+                            <th>Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th>1</th>
+                            <th>
+                                <p id="outItem1"></p>
+                            </th>
+                            <th>
+                                <p id="outQty1"></p>
+                            </th>
+                            <th>
+                                <p id="outRate1"></p>
+                            </th>
+                            <th>
+                                <div class="amout"><span id="outAmount1">0</span></div>
+                            </th>
+                        </tr>
+                        <tr>
+                            <th>2</th>
+                            <th>
+                                <p id="outItem2"></p>
+                            </th>
+                            <th>
+                                <p id="outQty2"></p>
+                            </th>
+                            <th>
+                                <p id="outRate2"></p>
+                            </th>
+                            <th>
+                                <div class="amout"><span id="outAmount2">0</span></div>
+
+                            </th>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="last">
+
+                    <div class="lastBox">
+                        <div class="Totle"><span>Total</span>
+                            <p id="outTotalAmount">0</p>
+                        </div>
+
+                        <div class="Totle"><span>GST</span>
+                            <p id="outGST">0</p>
+                        </div>
+
+                        <div class="Totle"><span>Net Amt</span>
+                            <p id="outNetAmount">0</p>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- </div> -->
+            </div>
+        </div>
+    </div>
+
+    <script src="./Script/javascript.js"></script>
+</body>
+
+</html>

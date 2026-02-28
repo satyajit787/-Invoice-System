@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.mainBox {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+}
+
+.inputBox {
+    width: 50%;
+    height: 80%;
+    border-radius: 8px;
+    border: 1px solid black;
+}
+
+.heding {
+    width: 100%;
+    height: 50px;
+    background-color: rgba(176, 176, 176, 0.478);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0.5px solid black;
+}
+
+.items {
+    width: 100%;
+    height: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-direction: column;
+}
+
+.details {
+    width: 100%;
+    /* height: 30px; */
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.inputField {
+    width: 400px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    overflow: hidden;
+
+}
+
+.inputFieldno {
+    width: 200px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    overflow: hidden;
+
+}
+
+.inputFieldno input {
+    width: 80%;
+    height: 100%;
+    border: none;
+    outline: none;
+}
+
+.inputFieldno span {
+    width: 100px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(194, 194, 194, 0.453);
+    border-right: 1px solid black;
+}
+
+.inputField span {
+    width: 100px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(194, 194, 194, 0.453);
+    border-right: 1px solid black;
+}
+
+.inputField input {
+    width: 100%;
+    border: none;
+    outline: none;
+}
+.table{
+ width: 80%;
+ padding: 10px;
+ height: 40px;
+    border: 1px solid black;
+    outline: none;
+}
+.last {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+}
+
+.last button {
+    padding: 10px;
+    background-color: rgb(48, 98, 199);
+    color: white;
+    border-radius: 5px;
+}
+
+.lastBox {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Totle {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    background-color: rgba(194, 194, 194, 0.512);
+    border: 1px solid black;
+
+}
+
+.Totle span {
+    padding: 8px;
+    border-right: 1px solid black;
+}
+
+.Totle input {
+    width: 100%;
+    height: 30px;
+    padding-left: 10px;
+    border: none;
+    outline: none;
+}
+
+.outputBox {
+    width: 50%;
+    height: 80%;
+    border: 1px solid black;
+
+}
